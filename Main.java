@@ -9,8 +9,8 @@ public class Main {
         String name = input.nextLine();
         // Udskriver brugerens navn i konsollen
         System.out.println("Dit navn er: " + name);
-        String Namelast = input.nextline ();
-
+        String Namelast = input.nextLine ();
+        System.out.println("Dit efternavn er: " + Namelast);
     }
 
 }
